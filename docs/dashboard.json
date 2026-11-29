@@ -1,19 +1,19 @@
 {
-  "scan_date": "2026-11-29T11:41:06.232285+00:00",
+  "scan_date": "2026-11-29T16:46:51.385676+00:00",
   "total_chains": 16,
   "total_discovered": 7105,
   "total_analyzed": 5539,
-  "total_findings": 68414,
-  "flagged_contracts": 4739,
+  "total_findings": 68406,
+  "flagged_contracts": 4740,
   "contracts_by_severity": {
-    "critical": 3960,
+    "critical": 3961,
     "high": 638,
     "medium": 141,
     "low": 0
   },
   "total_contracts": 7105,
-  "total_vulns": 68414,
-  "critical_count": 3960,
+  "total_vulns": 68406,
+  "critical_count": 3961,
   "high_count": 638,
   "medium_count": 141,
   "low_count": 0,
@@ -388,14 +388,14 @@
       "chain_emoji": "🌀",
       "discovered": 965,
       "analyzed": 756,
-      "findings": 8794,
-      "flagged": 679,
-      "critical": 639,
+      "findings": 8797,
+      "flagged": 680,
+      "critical": 640,
       "high": 33,
       "medium": 7,
       "low": 0,
       "contracts": 965,
-      "vulns": 8794
+      "vulns": 8797
     },
     "avalanche": {
       "chain_name": "Avalanche C-Chain",
@@ -444,14 +444,14 @@
       "chain_emoji": "🟡",
       "discovered": 1035,
       "analyzed": 847,
-      "findings": 9076,
-      "flagged": 723,
-      "critical": 585,
+      "findings": 9079,
+      "flagged": 724,
+      "critical": 586,
       "high": 114,
       "medium": 24,
       "low": 0,
       "contracts": 1035,
-      "vulns": 9076
+      "vulns": 9079
     },
     "celo": {
       "chain_name": "Celo",
@@ -570,14 +570,14 @@
       "chain_emoji": "🟣",
       "discovered": 868,
       "analyzed": 704,
-      "findings": 10052,
-      "flagged": 615,
-      "critical": 526,
+      "findings": 10038,
+      "flagged": 614,
+      "critical": 525,
       "high": 77,
       "medium": 12,
       "low": 0,
       "contracts": 868,
-      "vulns": 10052
+      "vulns": 10038
     },
     "pulsechain": {
       "chain_name": "PulseChain",
