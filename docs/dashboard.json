@@ -1,20 +1,20 @@
 {
-  "scan_date": "2026-11-30T13:11:38.054733+00:00",
+  "scan_date": "2026-11-30T20:53:48.455537+00:00",
   "total_chains": 16,
   "total_discovered": 7105,
   "total_analyzed": 5539,
-  "total_findings": 68406,
-  "flagged_contracts": 4740,
+  "total_findings": 68369,
+  "flagged_contracts": 4738,
   "contracts_by_severity": {
-    "critical": 3961,
-    "high": 638,
+    "critical": 3958,
+    "high": 639,
     "medium": 141,
     "low": 0
   },
   "total_contracts": 7105,
-  "total_vulns": 68406,
-  "critical_count": 3961,
-  "high_count": 638,
+  "total_vulns": 68369,
+  "critical_count": 3958,
+  "high_count": 639,
   "medium_count": 141,
   "low_count": 0,
   "pattern_count": 50,
@@ -402,14 +402,14 @@
       "chain_emoji": "🔺",
       "discovered": 473,
       "analyzed": 424,
-      "findings": 4414,
+      "findings": 4384,
       "flagged": 364,
-      "critical": 308,
-      "high": 44,
+      "critical": 307,
+      "high": 45,
       "medium": 12,
       "low": 0,
       "contracts": 473,
-      "vulns": 4414
+      "vulns": 4384
     },
     "base": {
       "chain_name": "Base",
@@ -444,14 +444,14 @@
       "chain_emoji": "🟡",
       "discovered": 1035,
       "analyzed": 847,
-      "findings": 9079,
-      "flagged": 724,
-      "critical": 586,
+      "findings": 9073,
+      "flagged": 722,
+      "critical": 584,
       "high": 114,
       "medium": 24,
       "low": 0,
       "contracts": 1035,
-      "vulns": 9079
+      "vulns": 9073
     },
     "celo": {
       "chain_name": "Celo",
@@ -472,14 +472,14 @@
       "chain_emoji": "💎",
       "discovered": 1725,
       "analyzed": 1252,
-      "findings": 19080,
+      "findings": 19078,
       "flagged": 1094,
       "critical": 831,
       "high": 208,
       "medium": 55,
       "low": 0,
       "contracts": 1725,
-      "vulns": 19080
+      "vulns": 19078
     },
     "gnosis": {
       "chain_name": "Gnosis",
@@ -570,14 +570,14 @@
       "chain_emoji": "🟣",
       "discovered": 868,
       "analyzed": 704,
-      "findings": 10038,
+      "findings": 10039,
       "flagged": 614,
       "critical": 525,
       "high": 77,
       "medium": 12,
       "low": 0,
       "contracts": 868,
-      "vulns": 10038
+      "vulns": 10039
     },
     "pulsechain": {
       "chain_name": "PulseChain",
