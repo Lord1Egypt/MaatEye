@@ -109083,6 +109083,23 @@
       "vuln_count": 15,
       "max_severity": "critical",
       "latest_result_hash": ""
+    },
+    "0xfb618679a73391fa0b048a20d43c6ae306da2288": {
+      "address": "0xfb618679a73391fa0b048a20d43c6ae306da2288",
+      "chain": "bnb",
+      "symbol": "",
+      "name": "",
+      "decimals": 18,
+      "source": "rpc_hourly",
+      "discovered_at": 1796501237.1587725,
+      "discovered_at_block": 0,
+      "last_scanned": 1796501238.2900505,
+      "scan_count": 1,
+      "has_source": true,
+      "verified_source": false,
+      "vuln_count": 0,
+      "max_severity": "",
+      "latest_result_hash": ""
     }
   },
   "linea": {

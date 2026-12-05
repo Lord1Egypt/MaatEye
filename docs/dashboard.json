@@ -1,7 +1,7 @@
 {
-  "scan_date": "2026-12-05T16:51:44.509519+00:00",
+  "scan_date": "2026-12-05T20:07:18.528768+00:00",
   "total_chains": 16,
-  "total_discovered": 7105,
+  "total_discovered": 7106,
   "total_analyzed": 5539,
   "total_findings": 68417,
   "flagged_contracts": 4739,
@@ -11,7 +11,7 @@
     "medium": 141,
     "low": 0
   },
-  "total_contracts": 7105,
+  "total_contracts": 7106,
   "total_vulns": 68417,
   "critical_count": 3960,
   "high_count": 638,
@@ -442,7 +442,7 @@
     "bnb": {
       "chain_name": "BNB Chain",
       "chain_emoji": "🟡",
-      "discovered": 1035,
+      "discovered": 1036,
       "analyzed": 847,
       "findings": 9073,
       "flagged": 722,
@@ -450,7 +450,7 @@
       "high": 114,
       "medium": 24,
       "low": 0,
-      "contracts": 1035,
+      "contracts": 1036,
       "vulns": 9073
     },
     "celo": {
