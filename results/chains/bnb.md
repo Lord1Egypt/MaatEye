@@ -3,7 +3,7 @@
 | Metric | Value |
 |--------|-------|
 | Contracts Scanned | 10 |
-| Vulnerabilities Found | 37 |
-| 🔴 Critical | 16 |
-| 🟡 High | 16 |
-| 🔵 Medium | 5 |
+| Vulnerabilities Found | 17 |
+| 🔴 Critical | 5 |
+| 🟡 High | 6 |
+| 🔵 Medium | 6 |
