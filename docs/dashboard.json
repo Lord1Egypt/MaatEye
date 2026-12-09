@@ -1,7 +1,7 @@
 {
-  "scan_date": "2026-12-09T00:37:46.205242+00:00",
+  "scan_date": "2026-12-09T12:28:16.077550+00:00",
   "total_chains": 16,
-  "total_discovered": 7107,
+  "total_discovered": 7109,
   "total_analyzed": 5540,
   "total_findings": 68397,
   "flagged_contracts": 4737,
@@ -11,7 +11,7 @@
     "medium": 141,
     "low": 0
   },
-  "total_contracts": 7107,
+  "total_contracts": 7109,
   "total_vulns": 68397,
   "critical_count": 3957,
   "high_count": 639,
@@ -386,7 +386,7 @@
     "arbitrum": {
       "chain_name": "Arbitrum One",
       "chain_emoji": "🌀",
-      "discovered": 965,
+      "discovered": 966,
       "analyzed": 756,
       "findings": 8794,
       "flagged": 679,
@@ -394,7 +394,7 @@
       "high": 33,
       "medium": 7,
       "low": 0,
-      "contracts": 965,
+      "contracts": 966,
       "vulns": 8794
     },
     "avalanche": {
@@ -442,7 +442,7 @@
     "bnb": {
       "chain_name": "BNB Chain",
       "chain_emoji": "🟡",
-      "discovered": 1036,
+      "discovered": 1037,
       "analyzed": 847,
       "findings": 9073,
       "flagged": 722,
@@ -450,7 +450,7 @@
       "high": 114,
       "medium": 24,
       "low": 0,
-      "contracts": 1036,
+      "contracts": 1037,
       "vulns": 9073
     },
     "celo": {
