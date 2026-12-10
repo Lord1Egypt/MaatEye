@@ -74025,6 +74025,23 @@
       "vuln_count": 2,
       "max_severity": "high",
       "latest_result_hash": ""
+    },
+    "0xee0064a1fecef1afa02371b711b2076409d17415": {
+      "address": "0xee0064a1fecef1afa02371b711b2076409d17415",
+      "chain": "avalanche",
+      "symbol": "",
+      "name": "",
+      "decimals": 18,
+      "source": "rpc_hourly",
+      "discovered_at": 1796875140.2567654,
+      "discovered_at_block": 0,
+      "last_scanned": 1796875140.9493368,
+      "scan_count": 1,
+      "has_source": true,
+      "verified_source": true,
+      "vuln_count": 5,
+      "max_severity": "high",
+      "latest_result_hash": ""
     }
   },
   "base": {
