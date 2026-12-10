@@ -91537,6 +91537,23 @@
       "vuln_count": 0,
       "max_severity": "",
       "latest_result_hash": ""
+    },
+    "0xb200000000000000000000045beafafbe0dc7664": {
+      "address": "0xb200000000000000000000045beafafbe0dc7664",
+      "chain": "base",
+      "symbol": "",
+      "name": "",
+      "decimals": 18,
+      "source": "rpc_hourly",
+      "discovered_at": 1796930588.8007343,
+      "discovered_at_block": 0,
+      "last_scanned": 1796930589.5460029,
+      "scan_count": 1,
+      "has_source": true,
+      "verified_source": false,
+      "vuln_count": 0,
+      "max_severity": "",
+      "latest_result_hash": ""
     }
   },
   "bnb": {

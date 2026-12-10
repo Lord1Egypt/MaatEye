@@ -1,7 +1,7 @@
 {
-  "scan_date": "2026-12-10T03:59:01.177810+00:00",
+  "scan_date": "2026-12-10T19:23:09.752307+00:00",
   "total_chains": 16,
-  "total_discovered": 7110,
+  "total_discovered": 7111,
   "total_analyzed": 5541,
   "total_findings": 68372,
   "flagged_contracts": 4738,
@@ -11,7 +11,7 @@
     "medium": 141,
     "low": 0
   },
-  "total_contracts": 7110,
+  "total_contracts": 7111,
   "total_vulns": 68372,
   "critical_count": 3956,
   "high_count": 641,
@@ -414,7 +414,7 @@
     "base": {
       "chain_name": "Base",
       "chain_emoji": "🔷",
-      "discovered": 1029,
+      "discovered": 1030,
       "analyzed": 876,
       "findings": 8216,
       "flagged": 645,
@@ -422,7 +422,7 @@
       "high": 131,
       "medium": 16,
       "low": 0,
-      "contracts": 1029,
+      "contracts": 1030,
       "vulns": 8216
     },
     "blast": {
