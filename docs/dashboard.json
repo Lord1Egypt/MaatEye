@@ -1,9 +1,9 @@
 {
-  "scan_date": "2026-12-11T10:01:28.710462+00:00",
+  "scan_date": "2026-12-12T01:13:59.369734+00:00",
   "total_chains": 16,
   "total_discovered": 7111,
   "total_analyzed": 5541,
-  "total_findings": 68448,
+  "total_findings": 68405,
   "flagged_contracts": 4740,
   "contracts_by_severity": {
     "critical": 3959,
@@ -12,7 +12,7 @@
     "low": 0
   },
   "total_contracts": 7111,
-  "total_vulns": 68448,
+  "total_vulns": 68405,
   "critical_count": 3959,
   "high_count": 640,
   "medium_count": 141,
@@ -388,14 +388,14 @@
       "chain_emoji": "🌀",
       "discovered": 966,
       "analyzed": 756,
-      "findings": 8822,
+      "findings": 8797,
       "flagged": 680,
       "critical": 640,
       "high": 33,
       "medium": 7,
       "low": 0,
       "contracts": 966,
-      "vulns": 8822
+      "vulns": 8797
     },
     "avalanche": {
       "chain_name": "Avalanche C-Chain",
@@ -416,14 +416,14 @@
       "chain_emoji": "🔷",
       "discovered": 1030,
       "analyzed": 876,
-      "findings": 8230,
-      "flagged": 646,
-      "critical": 499,
+      "findings": 8216,
+      "flagged": 645,
+      "critical": 498,
       "high": 131,
       "medium": 16,
       "low": 0,
       "contracts": 1030,
-      "vulns": 8230
+      "vulns": 8216
     },
     "blast": {
       "chain_name": "Blast",
@@ -472,14 +472,14 @@
       "chain_emoji": "💎",
       "discovered": 1725,
       "analyzed": 1252,
-      "findings": 19080,
+      "findings": 19078,
       "flagged": 1094,
       "critical": 831,
       "high": 208,
       "medium": 55,
       "low": 0,
       "contracts": 1725,
-      "vulns": 19080
+      "vulns": 19078
     },
     "gnosis": {
       "chain_name": "Gnosis",
@@ -556,28 +556,28 @@
       "chain_emoji": "🔴",
       "discovered": 321,
       "analyzed": 257,
-      "findings": 3659,
-      "flagged": 232,
-      "critical": 210,
+      "findings": 3658,
+      "flagged": 233,
+      "critical": 211,
       "high": 9,
       "medium": 13,
       "low": 0,
       "contracts": 321,
-      "vulns": 3659
+      "vulns": 3658
     },
     "polygon": {
       "chain_name": "Polygon",
       "chain_emoji": "🟣",
       "discovered": 868,
       "analyzed": 704,
-      "findings": 10039,
+      "findings": 10038,
       "flagged": 614,
       "critical": 525,
       "high": 77,
       "medium": 12,
       "low": 0,
       "contracts": 868,
-      "vulns": 10039
+      "vulns": 10038
     },
     "pulsechain": {
       "chain_name": "PulseChain",
