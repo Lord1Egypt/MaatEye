@@ -16421,6 +16421,23 @@
       "vuln_count": 0,
       "max_severity": "",
       "latest_result_hash": ""
+    },
+    "0x79b6928644cb9bba2386d048ed4e053e4beb6162": {
+      "address": "0x79b6928644cb9bba2386d048ed4e053e4beb6162",
+      "chain": "arbitrum",
+      "symbol": "",
+      "name": "",
+      "decimals": 18,
+      "source": "rpc_hourly",
+      "discovered_at": 1797443448.257668,
+      "discovered_at_block": 0,
+      "last_scanned": 1797443449.9786894,
+      "scan_count": 1,
+      "has_source": true,
+      "verified_source": false,
+      "vuln_count": 0,
+      "max_severity": "",
+      "latest_result_hash": ""
     }
   },
   "polygon": {
@@ -109179,6 +109196,23 @@
       "discovered_at": 1796819293.5143793,
       "discovered_at_block": 0,
       "last_scanned": 1796819294.7906282,
+      "scan_count": 1,
+      "has_source": true,
+      "verified_source": false,
+      "vuln_count": 0,
+      "max_severity": "",
+      "latest_result_hash": ""
+    },
+    "0xff39070b072bebb57f000db0c95eb2cf61c967c8": {
+      "address": "0xff39070b072bebb57f000db0c95eb2cf61c967c8",
+      "chain": "bnb",
+      "symbol": "",
+      "name": "",
+      "decimals": 18,
+      "source": "rpc_hourly",
+      "discovered_at": 1797443448.0393615,
+      "discovered_at_block": 0,
+      "last_scanned": 1797443449.174096,
       "scan_count": 1,
       "has_source": true,
       "verified_source": false,
