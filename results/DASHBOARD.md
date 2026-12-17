@@ -1,17 +1,17 @@
 # 👁️⚖️ MaatEye — Vulnerability Dashboard
 
-**Last Scan:** 2026-12-16T18:41:15Z
-**Scan Time:** 16.7s
+**Last Scan:** 2026-12-17T14:54:41Z
+**Scan Time:** 28.4s
 **Contracts Scanned:** 61
-**Total Vulnerabilities:** 326
+**Total Vulnerabilities:** 325
 
 ## Summary
 
 | Severity | Count |
 |----------|-------|
-| 🔴 Critical | 165 |
-| 🟡 High | 137 |
-| 🔵 Medium | 24 |
+| 🔴 Critical | 163 |
+| 🟡 High | 136 |
+| 🔵 Medium | 26 |
 | 🟢 Low | 0 |
 
 ## Contracts with Critical Issues
@@ -27,10 +27,10 @@
 - `0x3ee2200efb3400fabb9aacf31297cbdd1d435d47` — BEP20Cardano (1 critical)
 - `0x2791bca1f2de4661ed88a30c99a7a9449aa84174` — UChildERC20Proxy (10 critical)
 - `0xc2132d05d31c914a87c6611c10748aeb04b58e8f` — UChildERC20Proxy (10 critical)
-- `0x9c2c5fd7b07e95ee044ddeba0e97a665f142394f` — UChildERC20Proxy (10 critical)
-- `0xb33eaad8d922b1083446dc23f610c2567fb5180f` — UChildERC20Proxy (10 critical)
 - `0x53e0bca35ec356bd5dddfebbd1fc0fd03fabad39` — ChildERC20 (11 critical)
+- `0xd6df932a45c0f255f85145f286ea0b292b21c90b` — UChildERC20Proxy (10 critical)
 - `0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca` — Proxy (6 critical)
+- `0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22` — Proxy (6 critical)
 - `0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9` — TransparentUpgradeableProxy (25 critical)
 - `0xaf88d065e77c8cc2239327c5edb3a432268e5831` — FiatTokenProxy (10 critical)
 - `0x912ce59144191c1204e64559fe8253a0e49e6548` — TransparentUpgradeableProxy (21 critical)
@@ -39,6 +39,7 @@
 - `0xba5ddd1f9d7f570dc94a51479a000e3bce967196` — ClonableBeaconProxy (2 critical)
 - `0x7f5c764cbc14f9669b88837ca1490cca17c31607` — OVMFiatToken (1 critical)
 - `0x94b008aa00579c1307b0ef2c499ad98a8ce58e58` — USDT (2 critical)
+- `0x68f180fcce6836688e9084f035309e29bf0a2095` — WBTC (2 critical)
 - `0x350a791bfc2c21f9ed5d10980dad2e2638ffa7f6` — LinkTokenOptimism (2 critical)
 - `0x76fb31fb4af56892a25e32cfc43de717950c9278` — L2CustomERC20 (2 critical)
 - `0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e` — FiatTokenProxy (10 critical)
