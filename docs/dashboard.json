@@ -1,20 +1,20 @@
 {
-  "scan_date": "2026-12-19T10:31:05.343141+00:00",
+  "scan_date": "2026-12-19T13:53:48.765873+00:00",
   "total_chains": 16,
   "total_discovered": 7113,
   "total_analyzed": 5541,
-  "total_findings": 68446,
+  "total_findings": 68421,
   "flagged_contracts": 4740,
   "contracts_by_severity": {
-    "critical": 3958,
-    "high": 641,
+    "critical": 3960,
+    "high": 639,
     "medium": 141,
     "low": 0
   },
   "total_contracts": 7113,
-  "total_vulns": 68446,
-  "critical_count": 3958,
-  "high_count": 641,
+  "total_vulns": 68421,
+  "critical_count": 3960,
+  "high_count": 639,
   "medium_count": 141,
   "low_count": 0,
   "pattern_count": 50,
@@ -388,14 +388,14 @@
       "chain_emoji": "🌀",
       "discovered": 967,
       "analyzed": 756,
-      "findings": 8822,
+      "findings": 8798,
       "flagged": 680,
       "critical": 640,
       "high": 33,
       "medium": 7,
       "low": 0,
       "contracts": 967,
-      "vulns": 8822
+      "vulns": 8798
     },
     "avalanche": {
       "chain_name": "Avalanche C-Chain",
@@ -556,14 +556,14 @@
       "chain_emoji": "🔴",
       "discovered": 321,
       "analyzed": 257,
-      "findings": 3658,
+      "findings": 3657,
       "flagged": 232,
-      "critical": 209,
-      "high": 10,
+      "critical": 211,
+      "high": 8,
       "medium": 13,
       "low": 0,
       "contracts": 321,
-      "vulns": 3658
+      "vulns": 3657
     },
     "polygon": {
       "chain_name": "Polygon",
