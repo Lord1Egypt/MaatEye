@@ -1,7 +1,7 @@
 {
-  "scan_date": "2026-12-23T05:28:26.349932+00:00",
+  "scan_date": "2026-12-23T13:24:53.525792+00:00",
   "total_chains": 16,
-  "total_discovered": 7117,
+  "total_discovered": 7118,
   "total_analyzed": 5542,
   "total_findings": 68425,
   "flagged_contracts": 4741,
@@ -11,7 +11,7 @@
     "medium": 141,
     "low": 0
   },
-  "total_contracts": 7117,
+  "total_contracts": 7118,
   "total_vulns": 68425,
   "critical_count": 3959,
   "high_count": 641,
@@ -400,7 +400,7 @@
     "avalanche": {
       "chain_name": "Avalanche C-Chain",
       "chain_emoji": "🔺",
-      "discovered": 475,
+      "discovered": 476,
       "analyzed": 426,
       "findings": 4421,
       "flagged": 366,
@@ -408,7 +408,7 @@
       "high": 46,
       "medium": 12,
       "low": 0,
-      "contracts": 475,
+      "contracts": 476,
       "vulns": 4421
     },
     "base": {
